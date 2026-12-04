@@ -1,0 +1,2351 @@
+[
+  {
+    "termino": "inteligencia artificial",
+    "año": "2018",
+    "bruto": 80,
+    "total_declarado": 80,
+    "paginas": 2,
+    "frase_exacta": 2,
+    "truncado": false
+  },
+  {
+    "termino": "inteligencia artificial",
+    "año": "2019",
+    "bruto": 94,
+    "total_declarado": 94,
+    "paginas": 2,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "inteligencia artificial",
+    "año": "2020",
+    "bruto": 72,
+    "total_declarado": 72,
+    "paginas": 2,
+    "frase_exacta": 2,
+    "truncado": false
+  },
+  {
+    "termino": "inteligencia artificial",
+    "año": "2021",
+    "bruto": 102,
+    "total_declarado": 102,
+    "paginas": 3,
+    "frase_exacta": 10,
+    "truncado": false
+  },
+  {
+    "termino": "inteligencia artificial",
+    "año": "2022",
+    "bruto": 129,
+    "total_declarado": 129,
+    "paginas": 3,
+    "frase_exacta": 23,
+    "truncado": false
+  },
+  {
+    "termino": "inteligencia artificial",
+    "año": "2023",
+    "bruto": 75,
+    "total_declarado": 75,
+    "paginas": 2,
+    "frase_exacta": 4,
+    "truncado": false
+  },
+  {
+    "termino": "inteligencia artificial",
+    "año": "2024",
+    "bruto": 108,
+    "total_declarado": 108,
+    "paginas": 3,
+    "frase_exacta": 16,
+    "truncado": false
+  },
+  {
+    "termino": "inteligencia artificial",
+    "año": "2025",
+    "bruto": 92,
+    "total_declarado": 92,
+    "paginas": 2,
+    "frase_exacta": 29,
+    "truncado": false
+  },
+  {
+    "termino": "inteligencia artificial",
+    "año": "2026",
+    "bruto": 90,
+    "total_declarado": 90,
+    "paginas": 2,
+    "frase_exacta": 27,
+    "truncado": false
+  },
+  {
+    "termino": "aprendizaje automático",
+    "año": "2018",
+    "bruto": 87,
+    "total_declarado": 87,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "aprendizaje automático",
+    "año": "2019",
+    "bruto": 73,
+    "total_declarado": 73,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "aprendizaje automático",
+    "año": "2020",
+    "bruto": 66,
+    "total_declarado": 66,
+    "paginas": 2,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "aprendizaje automático",
+    "año": "2021",
+    "bruto": 57,
+    "total_declarado": 57,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "aprendizaje automático",
+    "año": "2022",
+    "bruto": 90,
+    "total_declarado": 90,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "aprendizaje automático",
+    "año": "2023",
+    "bruto": 104,
+    "total_declarado": 104,
+    "paginas": 3,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "aprendizaje automático",
+    "año": "2024",
+    "bruto": 107,
+    "total_declarado": 107,
+    "paginas": 3,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "aprendizaje automático",
+    "año": "2025",
+    "bruto": 105,
+    "total_declarado": 105,
+    "paginas": 3,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "aprendizaje automático",
+    "año": "2026",
+    "bruto": 102,
+    "total_declarado": 102,
+    "paginas": 3,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "machine learning",
+    "año": "2018",
+    "bruto": 2,
+    "total_declarado": 2,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "machine learning",
+    "año": "2019",
+    "bruto": 14,
+    "total_declarado": 14,
+    "paginas": 1,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "machine learning",
+    "año": "2020",
+    "bruto": 8,
+    "total_declarado": 8,
+    "paginas": 1,
+    "frase_exacta": 3,
+    "truncado": false
+  },
+  {
+    "termino": "machine learning",
+    "año": "2021",
+    "bruto": 12,
+    "total_declarado": 12,
+    "paginas": 1,
+    "frase_exacta": 2,
+    "truncado": false
+  },
+  {
+    "termino": "machine learning",
+    "año": "2022",
+    "bruto": 6,
+    "total_declarado": 6,
+    "paginas": 1,
+    "frase_exacta": 2,
+    "truncado": false
+  },
+  {
+    "termino": "machine learning",
+    "año": "2023",
+    "bruto": 9,
+    "total_declarado": 9,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "machine learning",
+    "año": "2024",
+    "bruto": 23,
+    "total_declarado": 23,
+    "paginas": 1,
+    "frase_exacta": 3,
+    "truncado": false
+  },
+  {
+    "termino": "machine learning",
+    "año": "2025",
+    "bruto": 6,
+    "total_declarado": 6,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "machine learning",
+    "año": "2026",
+    "bruto": 12,
+    "total_declarado": 12,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento facial",
+    "año": "2018",
+    "bruto": 18,
+    "total_declarado": 18,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento facial",
+    "año": "2019",
+    "bruto": 38,
+    "total_declarado": 38,
+    "paginas": 1,
+    "frase_exacta": 4,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento facial",
+    "año": "2020",
+    "bruto": 38,
+    "total_declarado": 38,
+    "paginas": 1,
+    "frase_exacta": 4,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento facial",
+    "año": "2021",
+    "bruto": 94,
+    "total_declarado": 94,
+    "paginas": 2,
+    "frase_exacta": 3,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento facial",
+    "año": "2022",
+    "bruto": 53,
+    "total_declarado": 53,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento facial",
+    "año": "2023",
+    "bruto": 18,
+    "total_declarado": 18,
+    "paginas": 1,
+    "frase_exacta": 2,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento facial",
+    "año": "2024",
+    "bruto": 7,
+    "total_declarado": 7,
+    "paginas": 1,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento facial",
+    "año": "2025",
+    "bruto": 18,
+    "total_declarado": 18,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento facial",
+    "año": "2026",
+    "bruto": 15,
+    "total_declarado": 15,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "biometría",
+    "año": "2018",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "biometría",
+    "año": "2019",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "biometría",
+    "año": "2020",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "biometría",
+    "año": "2021",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "biometría",
+    "año": "2022",
+    "bruto": 2,
+    "total_declarado": 2,
+    "paginas": 1,
+    "frase_exacta": 2,
+    "truncado": false
+  },
+  {
+    "termino": "biometría",
+    "año": "2023",
+    "bruto": 1,
+    "total_declarado": 1,
+    "paginas": 1,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "biometría",
+    "año": "2024",
+    "bruto": 3,
+    "total_declarado": 3,
+    "paginas": 1,
+    "frase_exacta": 3,
+    "truncado": false
+  },
+  {
+    "termino": "biometría",
+    "año": "2025",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "biometría",
+    "año": "2026",
+    "bruto": 2,
+    "total_declarado": 2,
+    "paginas": 1,
+    "frase_exacta": 2,
+    "truncado": false
+  },
+  {
+    "termino": "analítica predictiva",
+    "año": "2018",
+    "bruto": 3,
+    "total_declarado": 3,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "analítica predictiva",
+    "año": "2019",
+    "bruto": 5,
+    "total_declarado": 5,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "analítica predictiva",
+    "año": "2020",
+    "bruto": 6,
+    "total_declarado": 6,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "analítica predictiva",
+    "año": "2021",
+    "bruto": 10,
+    "total_declarado": 10,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "analítica predictiva",
+    "año": "2022",
+    "bruto": 7,
+    "total_declarado": 7,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "analítica predictiva",
+    "año": "2023",
+    "bruto": 18,
+    "total_declarado": 18,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "analítica predictiva",
+    "año": "2024",
+    "bruto": 8,
+    "total_declarado": 8,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "analítica predictiva",
+    "año": "2025",
+    "bruto": 13,
+    "total_declarado": 13,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "analítica predictiva",
+    "año": "2026",
+    "bruto": 21,
+    "total_declarado": 21,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "procesamiento de lenguaje natural",
+    "año": "2018",
+    "bruto": 290,
+    "total_declarado": 290,
+    "paginas": 6,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "procesamiento de lenguaje natural",
+    "año": "2019",
+    "bruto": 289,
+    "total_declarado": 289,
+    "paginas": 6,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "procesamiento de lenguaje natural",
+    "año": "2020",
+    "bruto": 315,
+    "total_declarado": 315,
+    "paginas": 7,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "procesamiento de lenguaje natural",
+    "año": "2021",
+    "bruto": 355,
+    "total_declarado": 355,
+    "paginas": 8,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "procesamiento de lenguaje natural",
+    "año": "2022",
+    "bruto": 338,
+    "total_declarado": 338,
+    "paginas": 7,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "procesamiento de lenguaje natural",
+    "año": "2023",
+    "bruto": 306,
+    "total_declarado": 306,
+    "paginas": 7,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "procesamiento de lenguaje natural",
+    "año": "2024",
+    "bruto": 396,
+    "total_declarado": 396,
+    "paginas": 8,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "procesamiento de lenguaje natural",
+    "año": "2025",
+    "bruto": 436,
+    "total_declarado": 436,
+    "paginas": 9,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "procesamiento de lenguaje natural",
+    "año": "2026",
+    "bruto": 442,
+    "total_declarado": 442,
+    "paginas": 9,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "chatbot",
+    "año": "2018",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "chatbot",
+    "año": "2019",
+    "bruto": 3,
+    "total_declarado": 3,
+    "paginas": 1,
+    "frase_exacta": 3,
+    "truncado": false
+  },
+  {
+    "termino": "chatbot",
+    "año": "2020",
+    "bruto": 1,
+    "total_declarado": 1,
+    "paginas": 1,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "chatbot",
+    "año": "2021",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "chatbot",
+    "año": "2022",
+    "bruto": 5,
+    "total_declarado": 5,
+    "paginas": 1,
+    "frase_exacta": 5,
+    "truncado": false
+  },
+  {
+    "termino": "chatbot",
+    "año": "2023",
+    "bruto": 4,
+    "total_declarado": 4,
+    "paginas": 1,
+    "frase_exacta": 4,
+    "truncado": false
+  },
+  {
+    "termino": "chatbot",
+    "año": "2024",
+    "bruto": 1,
+    "total_declarado": 1,
+    "paginas": 1,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "chatbot",
+    "año": "2025",
+    "bruto": 4,
+    "total_declarado": 4,
+    "paginas": 1,
+    "frase_exacta": 4,
+    "truncado": false
+  },
+  {
+    "termino": "chatbot",
+    "año": "2026",
+    "bruto": 2,
+    "total_declarado": 2,
+    "paginas": 1,
+    "frase_exacta": 2,
+    "truncado": false
+  },
+  {
+    "termino": "asistente virtual",
+    "año": "2018",
+    "bruto": 89,
+    "total_declarado": 89,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "asistente virtual",
+    "año": "2019",
+    "bruto": 191,
+    "total_declarado": 191,
+    "paginas": 4,
+    "frase_exacta": 3,
+    "truncado": false
+  },
+  {
+    "termino": "asistente virtual",
+    "año": "2020",
+    "bruto": 195,
+    "total_declarado": 195,
+    "paginas": 4,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "asistente virtual",
+    "año": "2021",
+    "bruto": 230,
+    "total_declarado": 230,
+    "paginas": 5,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "asistente virtual",
+    "año": "2022",
+    "bruto": 214,
+    "total_declarado": 214,
+    "paginas": 5,
+    "frase_exacta": 3,
+    "truncado": false
+  },
+  {
+    "termino": "asistente virtual",
+    "año": "2023",
+    "bruto": 219,
+    "total_declarado": 219,
+    "paginas": 5,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "asistente virtual",
+    "año": "2024",
+    "bruto": 164,
+    "total_declarado": 164,
+    "paginas": 4,
+    "frase_exacta": 4,
+    "truncado": false
+  },
+  {
+    "termino": "asistente virtual",
+    "año": "2025",
+    "bruto": 163,
+    "total_declarado": 163,
+    "paginas": 4,
+    "frase_exacta": 4,
+    "truncado": false
+  },
+  {
+    "termino": "asistente virtual",
+    "año": "2026",
+    "bruto": 150,
+    "total_declarado": 150,
+    "paginas": 3,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "visión computacional",
+    "año": "2018",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "visión computacional",
+    "año": "2019",
+    "bruto": 2,
+    "total_declarado": 2,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "visión computacional",
+    "año": "2020",
+    "bruto": 2,
+    "total_declarado": 2,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "visión computacional",
+    "año": "2021",
+    "bruto": 2,
+    "total_declarado": 2,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "visión computacional",
+    "año": "2022",
+    "bruto": 8,
+    "total_declarado": 8,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "visión computacional",
+    "año": "2023",
+    "bruto": 7,
+    "total_declarado": 7,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "visión computacional",
+    "año": "2024",
+    "bruto": 2,
+    "total_declarado": 2,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "visión computacional",
+    "año": "2025",
+    "bruto": 4,
+    "total_declarado": 4,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "visión computacional",
+    "año": "2026",
+    "bruto": 6,
+    "total_declarado": 6,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "modelo predictivo",
+    "año": "2018",
+    "bruto": 180,
+    "total_declarado": 180,
+    "paginas": 4,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "modelo predictivo",
+    "año": "2019",
+    "bruto": 177,
+    "total_declarado": 177,
+    "paginas": 4,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "modelo predictivo",
+    "año": "2020",
+    "bruto": 142,
+    "total_declarado": 142,
+    "paginas": 3,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "modelo predictivo",
+    "año": "2021",
+    "bruto": 176,
+    "total_declarado": 176,
+    "paginas": 4,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "modelo predictivo",
+    "año": "2022",
+    "bruto": 289,
+    "total_declarado": 289,
+    "paginas": 6,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "modelo predictivo",
+    "año": "2023",
+    "bruto": 237,
+    "total_declarado": 237,
+    "paginas": 5,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "modelo predictivo",
+    "año": "2024",
+    "bruto": 254,
+    "total_declarado": 254,
+    "paginas": 6,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "modelo predictivo",
+    "año": "2025",
+    "bruto": 230,
+    "total_declarado": 230,
+    "paginas": 5,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "modelo predictivo",
+    "año": "2026",
+    "bruto": 214,
+    "total_declarado": 214,
+    "paginas": 5,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "algoritmo de scoring",
+    "año": "2018",
+    "bruto": 2,
+    "total_declarado": 2,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "algoritmo de scoring",
+    "año": "2019",
+    "bruto": 1,
+    "total_declarado": 1,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "algoritmo de scoring",
+    "año": "2020",
+    "bruto": 2,
+    "total_declarado": 2,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "algoritmo de scoring",
+    "año": "2021",
+    "bruto": 1,
+    "total_declarado": 1,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "algoritmo de scoring",
+    "año": "2022",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "algoritmo de scoring",
+    "año": "2023",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "algoritmo de scoring",
+    "año": "2024",
+    "bruto": 1,
+    "total_declarado": 1,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "algoritmo de scoring",
+    "año": "2025",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "algoritmo de scoring",
+    "año": "2026",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "deep learning",
+    "año": "2018",
+    "bruto": 3,
+    "total_declarado": 3,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "deep learning",
+    "año": "2019",
+    "bruto": 14,
+    "total_declarado": 14,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "deep learning",
+    "año": "2020",
+    "bruto": 8,
+    "total_declarado": 8,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "deep learning",
+    "año": "2021",
+    "bruto": 12,
+    "total_declarado": 12,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "deep learning",
+    "año": "2022",
+    "bruto": 7,
+    "total_declarado": 7,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "deep learning",
+    "año": "2023",
+    "bruto": 10,
+    "total_declarado": 10,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "deep learning",
+    "año": "2024",
+    "bruto": 18,
+    "total_declarado": 18,
+    "paginas": 1,
+    "frase_exacta": 2,
+    "truncado": false
+  },
+  {
+    "termino": "deep learning",
+    "año": "2025",
+    "bruto": 5,
+    "total_declarado": 5,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "deep learning",
+    "año": "2026",
+    "bruto": 12,
+    "total_declarado": 12,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "IA generativa",
+    "año": "2018",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "IA generativa",
+    "año": "2019",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "IA generativa",
+    "año": "2020",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "IA generativa",
+    "año": "2021",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "IA generativa",
+    "año": "2022",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "IA generativa",
+    "año": "2023",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "IA generativa",
+    "año": "2024",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "IA generativa",
+    "año": "2025",
+    "bruto": 2,
+    "total_declarado": 2,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "IA generativa",
+    "año": "2026",
+    "bruto": 3,
+    "total_declarado": 3,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "voicebot",
+    "año": "2018",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "voicebot",
+    "año": "2019",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "voicebot",
+    "año": "2020",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "voicebot",
+    "año": "2021",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "voicebot",
+    "año": "2022",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "voicebot",
+    "año": "2023",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "voicebot",
+    "año": "2024",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "voicebot",
+    "año": "2025",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "voicebot",
+    "año": "2026",
+    "bruto": 1,
+    "total_declarado": 1,
+    "paginas": 1,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "visión artificial",
+    "año": "2018",
+    "bruto": 49,
+    "total_declarado": 49,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "visión artificial",
+    "año": "2019",
+    "bruto": 41,
+    "total_declarado": 41,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "visión artificial",
+    "año": "2020",
+    "bruto": 22,
+    "total_declarado": 22,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "visión artificial",
+    "año": "2021",
+    "bruto": 52,
+    "total_declarado": 52,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "visión artificial",
+    "año": "2022",
+    "bruto": 65,
+    "total_declarado": 65,
+    "paginas": 2,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "visión artificial",
+    "año": "2023",
+    "bruto": 30,
+    "total_declarado": 30,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "visión artificial",
+    "año": "2024",
+    "bruto": 55,
+    "total_declarado": 55,
+    "paginas": 2,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "visión artificial",
+    "año": "2025",
+    "bruto": 60,
+    "total_declarado": 60,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "visión artificial",
+    "año": "2026",
+    "bruto": 51,
+    "total_declarado": 51,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "aprendizaje profundo",
+    "año": "2018",
+    "bruto": 68,
+    "total_declarado": 68,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "aprendizaje profundo",
+    "año": "2019",
+    "bruto": 52,
+    "total_declarado": 52,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "aprendizaje profundo",
+    "año": "2020",
+    "bruto": 48,
+    "total_declarado": 48,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "aprendizaje profundo",
+    "año": "2021",
+    "bruto": 40,
+    "total_declarado": 40,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "aprendizaje profundo",
+    "año": "2022",
+    "bruto": 68,
+    "total_declarado": 68,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "aprendizaje profundo",
+    "año": "2023",
+    "bruto": 97,
+    "total_declarado": 97,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "aprendizaje profundo",
+    "año": "2024",
+    "bruto": 92,
+    "total_declarado": 92,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "aprendizaje profundo",
+    "año": "2025",
+    "bruto": 90,
+    "total_declarado": 90,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "aprendizaje profundo",
+    "año": "2026",
+    "bruto": 86,
+    "total_declarado": 86,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento de voz",
+    "año": "2018",
+    "bruto": 32,
+    "total_declarado": 32,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento de voz",
+    "año": "2019",
+    "bruto": 55,
+    "total_declarado": 55,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento de voz",
+    "año": "2020",
+    "bruto": 29,
+    "total_declarado": 29,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento de voz",
+    "año": "2021",
+    "bruto": 37,
+    "total_declarado": 37,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento de voz",
+    "año": "2022",
+    "bruto": 23,
+    "total_declarado": 23,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento de voz",
+    "año": "2023",
+    "bruto": 26,
+    "total_declarado": 26,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento de voz",
+    "año": "2024",
+    "bruto": 27,
+    "total_declarado": 27,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento de voz",
+    "año": "2025",
+    "bruto": 28,
+    "total_declarado": 28,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento de voz",
+    "año": "2026",
+    "bruto": 23,
+    "total_declarado": 23,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento de imágenes",
+    "año": "2018",
+    "bruto": 57,
+    "total_declarado": 57,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento de imágenes",
+    "año": "2019",
+    "bruto": 107,
+    "total_declarado": 107,
+    "paginas": 3,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento de imágenes",
+    "año": "2020",
+    "bruto": 50,
+    "total_declarado": 50,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento de imágenes",
+    "año": "2021",
+    "bruto": 57,
+    "total_declarado": 57,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento de imágenes",
+    "año": "2022",
+    "bruto": 83,
+    "total_declarado": 83,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento de imágenes",
+    "año": "2023",
+    "bruto": 118,
+    "total_declarado": 118,
+    "paginas": 3,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento de imágenes",
+    "año": "2024",
+    "bruto": 87,
+    "total_declarado": 87,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento de imágenes",
+    "año": "2025",
+    "bruto": 77,
+    "total_declarado": 77,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento de imágenes",
+    "año": "2026",
+    "bruto": 69,
+    "total_declarado": 69,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento biométrico",
+    "año": "2018",
+    "bruto": 13,
+    "total_declarado": 13,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento biométrico",
+    "año": "2019",
+    "bruto": 38,
+    "total_declarado": 38,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento biométrico",
+    "año": "2020",
+    "bruto": 15,
+    "total_declarado": 15,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento biométrico",
+    "año": "2021",
+    "bruto": 10,
+    "total_declarado": 10,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento biométrico",
+    "año": "2022",
+    "bruto": 7,
+    "total_declarado": 7,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento biométrico",
+    "año": "2023",
+    "bruto": 16,
+    "total_declarado": 16,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento biométrico",
+    "año": "2024",
+    "bruto": 5,
+    "total_declarado": 5,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento biométrico",
+    "año": "2025",
+    "bruto": 23,
+    "total_declarado": 23,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "reconocimiento biométrico",
+    "año": "2026",
+    "bruto": 12,
+    "total_declarado": 12,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "análisis predictivo",
+    "año": "2018",
+    "bruto": 146,
+    "total_declarado": 146,
+    "paginas": 3,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "análisis predictivo",
+    "año": "2019",
+    "bruto": 154,
+    "total_declarado": 154,
+    "paginas": 4,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "análisis predictivo",
+    "año": "2020",
+    "bruto": 158,
+    "total_declarado": 158,
+    "paginas": 4,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "análisis predictivo",
+    "año": "2021",
+    "bruto": 170,
+    "total_declarado": 170,
+    "paginas": 4,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "análisis predictivo",
+    "año": "2022",
+    "bruto": 213,
+    "total_declarado": 213,
+    "paginas": 5,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "análisis predictivo",
+    "año": "2023",
+    "bruto": 157,
+    "total_declarado": 157,
+    "paginas": 4,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "análisis predictivo",
+    "año": "2024",
+    "bruto": 213,
+    "total_declarado": 213,
+    "paginas": 5,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "análisis predictivo",
+    "año": "2025",
+    "bruto": 219,
+    "total_declarado": 219,
+    "paginas": 5,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "análisis predictivo",
+    "año": "2026",
+    "bruto": 222,
+    "total_declarado": 222,
+    "paginas": 5,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "modelo de lenguaje",
+    "año": "2018",
+    "bruto": 166,
+    "total_declarado": 166,
+    "paginas": 4,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "modelo de lenguaje",
+    "año": "2019",
+    "bruto": 167,
+    "total_declarado": 167,
+    "paginas": 4,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "modelo de lenguaje",
+    "año": "2020",
+    "bruto": 127,
+    "total_declarado": 127,
+    "paginas": 3,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "modelo de lenguaje",
+    "año": "2021",
+    "bruto": 152,
+    "total_declarado": 152,
+    "paginas": 4,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "modelo de lenguaje",
+    "año": "2022",
+    "bruto": 262,
+    "total_declarado": 262,
+    "paginas": 6,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "modelo de lenguaje",
+    "año": "2023",
+    "bruto": 232,
+    "total_declarado": 232,
+    "paginas": 5,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "modelo de lenguaje",
+    "año": "2024",
+    "bruto": 237,
+    "total_declarado": 237,
+    "paginas": 5,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "modelo de lenguaje",
+    "año": "2025",
+    "bruto": 219,
+    "total_declarado": 219,
+    "paginas": 5,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "modelo de lenguaje",
+    "año": "2026",
+    "bruto": 201,
+    "total_declarado": 201,
+    "paginas": 5,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "bot conversacional",
+    "año": "2018",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "bot conversacional",
+    "año": "2019",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "bot conversacional",
+    "año": "2020",
+    "bruto": 2,
+    "total_declarado": 2,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "bot conversacional",
+    "año": "2021",
+    "bruto": 1,
+    "total_declarado": 1,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "bot conversacional",
+    "año": "2022",
+    "bruto": 1,
+    "total_declarado": 1,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "bot conversacional",
+    "año": "2023",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "bot conversacional",
+    "año": "2024",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "bot conversacional",
+    "año": "2025",
+    "bruto": 5,
+    "total_declarado": 5,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "bot conversacional",
+    "año": "2026",
+    "bruto": 0,
+    "total_declarado": 0,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "sistema experto",
+    "año": "2018",
+    "bruto": 2000,
+    "total_declarado": 4011,
+    "paginas": 40,
+    "frase_exacta": 0,
+    "truncado": true
+  },
+  {
+    "termino": "sistema experto",
+    "año": "2019",
+    "bruto": 2000,
+    "total_declarado": 3936,
+    "paginas": 40,
+    "frase_exacta": 0,
+    "truncado": true
+  },
+  {
+    "termino": "sistema experto",
+    "año": "2020",
+    "bruto": 2000,
+    "total_declarado": 3450,
+    "paginas": 40,
+    "frase_exacta": 0,
+    "truncado": true
+  },
+  {
+    "termino": "sistema experto",
+    "año": "2021",
+    "bruto": 2000,
+    "total_declarado": 4275,
+    "paginas": 40,
+    "frase_exacta": 0,
+    "truncado": true
+  },
+  {
+    "termino": "sistema experto",
+    "año": "2022",
+    "bruto": 2000,
+    "total_declarado": 4923,
+    "paginas": 40,
+    "frase_exacta": 0,
+    "truncado": true
+  },
+  {
+    "termino": "sistema experto",
+    "año": "2023",
+    "bruto": 2000,
+    "total_declarado": 4456,
+    "paginas": 40,
+    "frase_exacta": 0,
+    "truncado": true
+  },
+  {
+    "termino": "sistema experto",
+    "año": "2024",
+    "bruto": 2000,
+    "total_declarado": 4317,
+    "paginas": 40,
+    "frase_exacta": 0,
+    "truncado": true
+  },
+  {
+    "termino": "sistema experto",
+    "año": "2025",
+    "bruto": 2000,
+    "total_declarado": 4269,
+    "paginas": 40,
+    "frase_exacta": 0,
+    "truncado": true
+  },
+  {
+    "termino": "sistema experto",
+    "año": "2026",
+    "bruto": 2000,
+    "total_declarado": 3924,
+    "paginas": 40,
+    "frase_exacta": 0,
+    "truncado": true
+  },
+  {
+    "termino": "minería de datos",
+    "año": "2018",
+    "bruto": 364,
+    "total_declarado": 364,
+    "paginas": 8,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "minería de datos",
+    "año": "2019",
+    "bruto": 387,
+    "total_declarado": 387,
+    "paginas": 8,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "minería de datos",
+    "año": "2020",
+    "bruto": 454,
+    "total_declarado": 454,
+    "paginas": 10,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "minería de datos",
+    "año": "2021",
+    "bruto": 484,
+    "total_declarado": 484,
+    "paginas": 10,
+    "frase_exacta": 2,
+    "truncado": false
+  },
+  {
+    "termino": "minería de datos",
+    "año": "2022",
+    "bruto": 478,
+    "total_declarado": 478,
+    "paginas": 10,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "minería de datos",
+    "año": "2023",
+    "bruto": 501,
+    "total_declarado": 501,
+    "paginas": 11,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "minería de datos",
+    "año": "2024",
+    "bruto": 517,
+    "total_declarado": 517,
+    "paginas": 11,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "minería de datos",
+    "año": "2025",
+    "bruto": 485,
+    "total_declarado": 485,
+    "paginas": 10,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "minería de datos",
+    "año": "2026",
+    "bruto": 396,
+    "total_declarado": 396,
+    "paginas": 8,
+    "frase_exacta": 3,
+    "truncado": false
+  },
+  {
+    "termino": "ciencia de datos",
+    "año": "2018",
+    "bruto": 384,
+    "total_declarado": 384,
+    "paginas": 8,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "ciencia de datos",
+    "año": "2019",
+    "bruto": 395,
+    "total_declarado": 395,
+    "paginas": 8,
+    "frase_exacta": 2,
+    "truncado": false
+  },
+  {
+    "termino": "ciencia de datos",
+    "año": "2020",
+    "bruto": 458,
+    "total_declarado": 458,
+    "paginas": 10,
+    "frase_exacta": 3,
+    "truncado": false
+  },
+  {
+    "termino": "ciencia de datos",
+    "año": "2021",
+    "bruto": 503,
+    "total_declarado": 503,
+    "paginas": 11,
+    "frase_exacta": 3,
+    "truncado": false
+  },
+  {
+    "termino": "ciencia de datos",
+    "año": "2022",
+    "bruto": 481,
+    "total_declarado": 481,
+    "paginas": 10,
+    "frase_exacta": 8,
+    "truncado": false
+  },
+  {
+    "termino": "ciencia de datos",
+    "año": "2023",
+    "bruto": 516,
+    "total_declarado": 516,
+    "paginas": 11,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "ciencia de datos",
+    "año": "2024",
+    "bruto": 530,
+    "total_declarado": 530,
+    "paginas": 11,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "ciencia de datos",
+    "año": "2025",
+    "bruto": 469,
+    "total_declarado": 469,
+    "paginas": 10,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "ciencia de datos",
+    "año": "2026",
+    "bruto": 417,
+    "total_declarado": 417,
+    "paginas": 9,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "automatización robótica de procesos",
+    "año": "2018",
+    "bruto": 382,
+    "total_declarado": 382,
+    "paginas": 8,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "automatización robótica de procesos",
+    "año": "2019",
+    "bruto": 250,
+    "total_declarado": 250,
+    "paginas": 5,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "automatización robótica de procesos",
+    "año": "2020",
+    "bruto": 270,
+    "total_declarado": 270,
+    "paginas": 6,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "automatización robótica de procesos",
+    "año": "2021",
+    "bruto": 285,
+    "total_declarado": 285,
+    "paginas": 6,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "automatización robótica de procesos",
+    "año": "2022",
+    "bruto": 372,
+    "total_declarado": 372,
+    "paginas": 8,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "automatización robótica de procesos",
+    "año": "2023",
+    "bruto": 262,
+    "total_declarado": 262,
+    "paginas": 6,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "automatización robótica de procesos",
+    "año": "2024",
+    "bruto": 224,
+    "total_declarado": 224,
+    "paginas": 5,
+    "frase_exacta": 3,
+    "truncado": false
+  },
+  {
+    "termino": "automatización robótica de procesos",
+    "año": "2025",
+    "bruto": 365,
+    "total_declarado": 365,
+    "paginas": 8,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "automatización robótica de procesos",
+    "año": "2026",
+    "bruto": 365,
+    "total_declarado": 365,
+    "paginas": 8,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "gemelo digital",
+    "año": "2018",
+    "bruto": 165,
+    "total_declarado": 165,
+    "paginas": 4,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "gemelo digital",
+    "año": "2019",
+    "bruto": 243,
+    "total_declarado": 243,
+    "paginas": 5,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "gemelo digital",
+    "año": "2020",
+    "bruto": 224,
+    "total_declarado": 224,
+    "paginas": 5,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "gemelo digital",
+    "año": "2021",
+    "bruto": 410,
+    "total_declarado": 410,
+    "paginas": 9,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "gemelo digital",
+    "año": "2022",
+    "bruto": 364,
+    "total_declarado": 364,
+    "paginas": 8,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "gemelo digital",
+    "año": "2023",
+    "bruto": 337,
+    "total_declarado": 337,
+    "paginas": 7,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "gemelo digital",
+    "año": "2024",
+    "bruto": 355,
+    "total_declarado": 355,
+    "paginas": 8,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "gemelo digital",
+    "año": "2025",
+    "bruto": 472,
+    "total_declarado": 472,
+    "paginas": 10,
+    "frase_exacta": 1,
+    "truncado": false
+  },
+  {
+    "termino": "gemelo digital",
+    "año": "2026",
+    "bruto": 361,
+    "total_declarado": 361,
+    "paginas": 8,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "detección automática",
+    "año": "2018",
+    "bruto": 43,
+    "total_declarado": 43,
+    "paginas": 1,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "detección automática",
+    "año": "2019",
+    "bruto": 64,
+    "total_declarado": 64,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "detección automática",
+    "año": "2020",
+    "bruto": 86,
+    "total_declarado": 86,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "detección automática",
+    "año": "2021",
+    "bruto": 120,
+    "total_declarado": 120,
+    "paginas": 3,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "detección automática",
+    "año": "2022",
+    "bruto": 83,
+    "total_declarado": 83,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "detección automática",
+    "año": "2023",
+    "bruto": 80,
+    "total_declarado": 80,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "detección automática",
+    "año": "2024",
+    "bruto": 83,
+    "total_declarado": 83,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "detección automática",
+    "año": "2025",
+    "bruto": 82,
+    "total_declarado": 82,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  },
+  {
+    "termino": "detección automática",
+    "año": "2026",
+    "bruto": 74,
+    "total_declarado": 74,
+    "paginas": 2,
+    "frase_exacta": 0,
+    "truncado": false
+  }
+]

@@ -1,0 +1,23 @@
+id: universidad-nacional-agraria-la-molina--conv-proc-31-2026-unalm-1--inteligencia-artificial
+entidad_id: universidad-nacional-agraria-la-molina
+nombre: CONV-PROC-31-2026-UNALM-1
+sector: Por clasificar
+nivel_gobierno: nacional
+finalidad: ASESORÍA ESPECIALIZADA PARA FORTALECIMIENTO INSTITUCIONAL MEDIANTE EL DICTADO DE UN CURSO TALLER DE SISTEMAS DE INFORMACIÓN GEOGRÁFICA DE NIVEL INTERMEDIO ASISTIDO POR INTELIGENCIA ARTIFICIAL PARA EN ANÁLISIS DE ECOSISTEMAS Y VARIABLES AMBIENTALES (SACCI 002-2026)- UO 04 102 02 01
+tipo_decision: ''
+supervision_humana_declarada: no_declarado
+proveedor: ''
+vinculo_contractual: ''
+presupuesto: '16350.0'
+estado: indeterminado
+tecnologias: ''
+clasificacion_riesgo_propia: pendiente_de_clasificar
+mapeo_eu_ai_act: ''
+mapeo_nist_ai_rmf: ''
+nivel_confianza: inferido_contratacion
+evidencia:
+- url: https://contratacionesabiertas.oece.gob.pe/api/v1/release/ocds-dgv273-seacev3-1261379-2026-11-27T10:18:46.475994-05:00
+  fecha_captura: '2026-12-04'
+  descripcion: 'Candidato detectado por el término "inteligencia artificial" en contrataciones OECE 2026 (ocid: ocds-dgv273-seacev3-1261379).'
+fecha_alta_registro: '2026-12-04'
+notas: Candidato generado automáticamente por extractores/oece_contrataciones.py. Pendiente de revisión y confirmación.

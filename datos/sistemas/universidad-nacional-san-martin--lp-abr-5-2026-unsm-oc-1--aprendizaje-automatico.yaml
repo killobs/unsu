@@ -1,0 +1,23 @@
+id: universidad-nacional-san-martin--lp-abr-5-2026-unsm-oc-1--aprendizaje-automatico
+entidad_id: universidad-nacional-san-martin
+nombre: LP-ABR-5-2026-UNSM/OC-1
+sector: Por clasificar
+nivel_gobierno: nacional
+finalidad: ADQUISICIÓN DE BIENES (SCANNER DIGITALIZADOR) DEL PROYECTO ¿MODELO INTELIGENTE DE DIAGNÓSTICO AUTOMATIZADO DE LESIONES CERVICOUTERINAS EN IMÁGENES DIGITALES DE PAPANICOLAOU MEDIANTE MODELO DE APRENDIZAJE AUTOMÁTICO HÍBRIDO, LÓGICA DIFUSA Y ANÁLISIS DE PATRONES CITOLÓGICOS MULTIESCALARES.
+tipo_decision: ''
+supervision_humana_declarada: no_declarado
+proveedor: ''
+vinculo_contractual: ''
+presupuesto: '100000.0'
+estado: indeterminado
+tecnologias: ''
+clasificacion_riesgo_propia: pendiente_de_clasificar
+mapeo_eu_ai_act: ''
+mapeo_nist_ai_rmf: ''
+nivel_confianza: inferido_contratacion
+evidencia:
+- url: https://contratacionesabiertas.oece.gob.pe/api/v1/release/ocds-dgv273-seacev3-1248430-2026-10-18T18:50:49.023068-05:00
+  fecha_captura: '2026-12-04'
+  descripcion: 'Candidato detectado por el término "aprendizaje automático" en contrataciones OECE 2026 (ocid: ocds-dgv273-seacev3-1248430).'
+fecha_alta_registro: '2026-12-04'
+notas: Candidato generado automáticamente por extractores/oece_contrataciones.py. Pendiente de revisión y confirmación.

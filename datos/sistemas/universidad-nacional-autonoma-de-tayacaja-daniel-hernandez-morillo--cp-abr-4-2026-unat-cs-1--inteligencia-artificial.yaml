@@ -1,0 +1,23 @@
+id: universidad-nacional-autonoma-de-tayacaja-daniel-hernandez-morillo--cp-abr-4-2026-unat-cs-1--inteligencia-artificial
+entidad_id: universidad-nacional-autonoma-de-tayacaja-daniel-hernandez-morillo
+nombre: CP-ABR-4-2026-UNAT/CS.-1
+sector: Por clasificar
+nivel_gobierno: nacional
+finalidad: CONTRATACIÓN DE MANTENIMIENTO Y ACONDICIONAMIENTO DE LA INFRAESTRUCTURA FÍSICA DESTINADA AL LABORATORIO DE ANALÍTICA INDUSTRIAL, INTELIGENCIA ARTIFICIAL Y GEMELOS DIGITALES DE LA ESCUELA PROFESIONAL DE INGENIERÍA INDUSTRIAL DE LA UNIVERSIDAD NACIONAL AUTÓNOMA DE TAYACAJA DANIEL HERNANDEZ MORILLO
+tipo_decision: ''
+supervision_humana_declarada: no_declarado
+proveedor: ''
+vinculo_contractual: ''
+presupuesto: '149400.0'
+estado: indeterminado
+tecnologias: ''
+clasificacion_riesgo_propia: pendiente_de_clasificar
+mapeo_eu_ai_act: ''
+mapeo_nist_ai_rmf: ''
+nivel_confianza: inferido_contratacion
+evidencia:
+- url: https://contratacionesabiertas.oece.gob.pe/api/v1/release/ocds-dgv273-seacev3-1250345-2026-10-29T10:24:40.912376-05:00
+  fecha_captura: '2026-12-04'
+  descripcion: 'Candidato detectado por el término "inteligencia artificial" en contrataciones OECE 2026 (ocid: ocds-dgv273-seacev3-1250345).'
+fecha_alta_registro: '2026-12-04'
+notas: Candidato generado automáticamente por extractores/oece_contrataciones.py. Pendiente de revisión y confirmación.

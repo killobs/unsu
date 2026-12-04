@@ -1,0 +1,23 @@
+id: seguro-integral-de-salud--cp-abr-12-2026-sis-1--chatbot
+entidad_id: seguro-integral-de-salud
+nombre: CP-ABR-12-2026-SIS-1
+sector: Por clasificar
+nivel_gobierno: nacional
+finalidad: SERVICIO DE DESARROLLO E IMPLEMENTACIÓN DE CHATBOT, EN EL MARCO DE LA EJECUCIÓN DEL PLAN DE GOBIERNO Y TRANSFORMACIÓN DIGITAL DEL SEGURO INTEGRAL DE SALUD
+tipo_decision: ''
+supervision_humana_declarada: no_declarado
+proveedor: ''
+vinculo_contractual: ''
+presupuesto: '82000.0'
+estado: indeterminado
+tecnologias: ''
+clasificacion_riesgo_propia: pendiente_de_clasificar
+mapeo_eu_ai_act: ''
+mapeo_nist_ai_rmf: ''
+nivel_confianza: inferido_contratacion
+evidencia:
+- url: https://contratacionesabiertas.oece.gob.pe/api/v1/release/ocds-dgv273-seacev3-1254040-2026-12-04T10:19:16.923421-05:00
+  fecha_captura: '2026-12-04'
+  descripcion: 'Candidato detectado por el término "chatbot" en contrataciones OECE 2026 (ocid: ocds-dgv273-seacev3-1254040).'
+fecha_alta_registro: '2026-12-04'
+notas: Candidato generado automáticamente por extractores/oece_contrataciones.py. Pendiente de revisión y confirmación.

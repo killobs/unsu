@@ -1,0 +1,23 @@
+id: superintendencia-de-banca-seguros-y-afp--cp-abr-44-2026-sbs-1--inteligencia-artificial
+entidad_id: superintendencia-de-banca-seguros-y-afp
+nombre: CP-ABR-44-2026-SBS-1
+sector: Por clasificar
+nivel_gobierno: nacional
+finalidad: CONTRATACION DE LOS SERVICIOS DE IMPLEMENTACION, CONFIGURACION, OPERACION Y SOPORTE DE UNA PLATAFORMA DE AGENTES CONVERSACIONALES CON INTELIGENCIA ARTIFICIAL PARA ATENCION DE SOPORTE TECNICO
+tipo_decision: ''
+supervision_humana_declarada: no_declarado
+proveedor: ''
+vinculo_contractual: ''
+presupuesto: '0.0'
+estado: indeterminado
+tecnologias: ''
+clasificacion_riesgo_propia: pendiente_de_clasificar
+mapeo_eu_ai_act: ''
+mapeo_nist_ai_rmf: ''
+nivel_confianza: inferido_contratacion
+evidencia:
+- url: https://contratacionesabiertas.oece.gob.pe/api/v1/release/ocds-dgv273-seacev3-2026-1922-124-2026-12-04T10:19:55.887797-05:00
+  fecha_captura: '2026-12-04'
+  descripcion: 'Candidato detectado por el término "inteligencia artificial" en contrataciones OECE 2026 (ocid: ocds-dgv273-seacev3-2026-1922-124).'
+fecha_alta_registro: '2026-12-04'
+notas: Candidato generado automáticamente por extractores/oece_contrataciones.py. Pendiente de revisión y confirmación.

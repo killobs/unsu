@@ -1,0 +1,23 @@
+id: registro-nacional-de-identificacion-y-estado-civil--directa-directa-16-2026-reniec-1--inteligencia-artificial
+entidad_id: registro-nacional-de-identificacion-y-estado-civil
+nombre: DIRECTA-DIRECTA-16-2026-RENIEC-1
+sector: Identidad y registros
+nivel_gobierno: nacional
+finalidad: Servicio de suscripción al software del asistente integral - Chatbot con inteligencia artificial en la nube en modo PaaS de la marca AIVO
+tipo_decision: ''
+supervision_humana_declarada: no_declarado
+proveedor: ''
+vinculo_contractual: ''
+presupuesto: '2829587.0'
+estado: indeterminado
+tecnologias: ''
+clasificacion_riesgo_propia: pendiente_de_clasificar
+mapeo_eu_ai_act: ''
+mapeo_nist_ai_rmf: ''
+nivel_confianza: inferido_contratacion
+evidencia:
+- url: https://contratacionesabiertas.oece.gob.pe/api/v1/release/ocds-dgv273-seacev3-1256020-2026-11-04T10:21:10.356466-05:00
+  fecha_captura: '2026-12-04'
+  descripcion: 'Candidato detectado por el término "inteligencia artificial" en contrataciones OECE 2026 (ocid: ocds-dgv273-seacev3-1256020).'
+fecha_alta_registro: '2026-12-04'
+notas: Candidato generado automáticamente por extractores/oece_contrataciones.py. Pendiente de revisión y confirmación.

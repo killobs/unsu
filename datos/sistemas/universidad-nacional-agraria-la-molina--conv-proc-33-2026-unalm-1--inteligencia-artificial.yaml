@@ -1,0 +1,23 @@
+id: universidad-nacional-agraria-la-molina--conv-proc-33-2026-unalm-1--inteligencia-artificial
+entidad_id: universidad-nacional-agraria-la-molina
+nombre: CONV-PROC-33-2026-UNALM-1
+sector: Por clasificar
+nivel_gobierno: nacional
+finalidad: ASESORÍA ESPECIALIZADA PARA FORTALECIMIENTO INSTITUCIONAL CON UNSCH MEDIANTE CAPACITACIÓN EN APLICACIONES DE LA INTELIGENCIA ARTIFICIAL EN HIDROLOGÍA (SACCI 003-2026)
+tipo_decision: ''
+supervision_humana_declarada: no_declarado
+proveedor: ''
+vinculo_contractual: ''
+presupuesto: '16304.35'
+estado: indeterminado
+tecnologias: ''
+clasificacion_riesgo_propia: pendiente_de_clasificar
+mapeo_eu_ai_act: ''
+mapeo_nist_ai_rmf: ''
+nivel_confianza: inferido_contratacion
+evidencia:
+- url: https://contratacionesabiertas.oece.gob.pe/api/v1/release/ocds-dgv273-seacev3-1262188-2026-11-27T10:19:42.314055-05:00
+  fecha_captura: '2026-12-04'
+  descripcion: 'Candidato detectado por el término "inteligencia artificial" en contrataciones OECE 2026 (ocid: ocds-dgv273-seacev3-1262188).'
+fecha_alta_registro: '2026-12-04'
+notas: Candidato generado automáticamente por extractores/oece_contrataciones.py. Pendiente de revisión y confirmación.

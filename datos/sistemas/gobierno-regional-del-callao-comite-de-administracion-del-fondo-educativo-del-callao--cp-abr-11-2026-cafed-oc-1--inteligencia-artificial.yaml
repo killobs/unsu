@@ -1,0 +1,23 @@
+id: gobierno-regional-del-callao-comite-de-administracion-del-fondo-educativo-del-callao--cp-abr-11-2026-cafed-oc-1--inteligencia-artificial
+entidad_id: gobierno-regional-del-callao-comite-de-administracion-del-fondo-educativo-del-callao
+nombre: CP-ABR-11-2026-CAFED/OC-1
+sector: Por clasificar
+nivel_gobierno: nacional
+finalidad: CONTRATACION DEL SERVICIO DE ¿CAPACITACION DOCENTE EN USO PEDAGOGICO DE ROBOTICA, ARDUINO, INTELIGENCIA ARTIFICIAL Y FABRICACION DIGITAL EN EL AREA DE CIENCIA Y TECNOLOGIA¿ PARA LA ACTIVIDAD ¿FORTALECIMIENTO DE CAPACIDADES DOCENTES PARA LA EDUCACION BASICA REGULAR EN LA REGION CALLAO ¿ 2026
+tipo_decision: ''
+supervision_humana_declarada: no_declarado
+proveedor: ''
+vinculo_contractual: ''
+presupuesto: '253000.0'
+estado: indeterminado
+tecnologias: ''
+clasificacion_riesgo_propia: pendiente_de_clasificar
+mapeo_eu_ai_act: ''
+mapeo_nist_ai_rmf: ''
+nivel_confianza: inferido_contratacion
+evidencia:
+- url: https://contratacionesabiertas.oece.gob.pe/api/v1/release/ocds-dgv273-seacev3-1249858-2026-11-05T10:21:21.089375-05:00
+  fecha_captura: '2026-12-04'
+  descripcion: 'Candidato detectado por el término "inteligencia artificial" en contrataciones OECE 2026 (ocid: ocds-dgv273-seacev3-1249858).'
+fecha_alta_registro: '2026-12-04'
+notas: Candidato generado automáticamente por extractores/oece_contrataciones.py. Pendiente de revisión y confirmación.

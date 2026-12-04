@@ -1,0 +1,23 @@
+id: programa-nacional-de-investigacion-cientifica-y-estudios-avanzados--conv-proc-30-2026-prociencia-bm-1--inteligencia-artificial
+entidad_id: programa-nacional-de-investigacion-cientifica-y-estudios-avanzados
+nombre: CONV-PROC-30-2026-PROCIENCIA-BM-1
+sector: Por clasificar
+nivel_gobierno: nacional
+finalidad: Analista Técnico en Inteligencia Artificial para la Plataforma de Gestión de Fondos Concursables
+tipo_decision: ''
+supervision_humana_declarada: no_declarado
+proveedor: ''
+vinculo_contractual: ''
+presupuesto: '80000.0'
+estado: indeterminado
+tecnologias: ''
+clasificacion_riesgo_propia: pendiente_de_clasificar
+mapeo_eu_ai_act: ''
+mapeo_nist_ai_rmf: ''
+nivel_confianza: inferido_contratacion
+evidencia:
+- url: https://contratacionesabiertas.oece.gob.pe/api/v1/release/ocds-dgv273-seacev3-1269958-2026-12-04T10:20:11.881085-05:00
+  fecha_captura: '2026-12-04'
+  descripcion: 'Candidato detectado por el término "inteligencia artificial" en contrataciones OECE 2026 (ocid: ocds-dgv273-seacev3-1269958).'
+fecha_alta_registro: '2026-12-04'
+notas: Candidato generado automáticamente por extractores/oece_contrataciones.py. Pendiente de revisión y confirmación.

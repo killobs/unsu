@@ -1,0 +1,23 @@
+id: ministerio-publico-carpeta-fiscal-electronica--conv-proc-1-2026-lpi-bid-1--biometria
+entidad_id: ministerio-publico-carpeta-fiscal-electronica
+nombre: CONV-PROC-1-2026-LPI-BID-1
+sector: Por clasificar
+nivel_gobierno: nacional
+finalidad: ADQUISICIÓN DE SOFTWARE DE BIOMETRÍA DE VOZ PARA EL ÁREA DE FONÉTICA LINGÜÍSTICA Y ACÚSTICA FORENSE DE LA OFICINA DE PERITAJES DEL MINISTERIO PÚBLICO
+tipo_decision: ''
+supervision_humana_declarada: no_declarado
+proveedor: ''
+vinculo_contractual: ''
+presupuesto: '1327736.0'
+estado: indeterminado
+tecnologias: ''
+clasificacion_riesgo_propia: pendiente_de_clasificar
+mapeo_eu_ai_act: ''
+mapeo_nist_ai_rmf: ''
+nivel_confianza: inferido_contratacion
+evidencia:
+- url: https://contratacionesabiertas.oece.gob.pe/api/v1/release/ocds-dgv273-seacev3-1270158-2026-12-04T10:18:52.362002-05:00
+  fecha_captura: '2026-12-04'
+  descripcion: 'Candidato detectado por el término "biometría" en contrataciones OECE 2026 (ocid: ocds-dgv273-seacev3-1270158).'
+fecha_alta_registro: '2026-12-04'
+notas: Candidato generado automáticamente por extractores/oece_contrataciones.py. Pendiente de revisión y confirmación.

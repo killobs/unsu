@@ -1,0 +1,23 @@
+id: gobierno-regional-de-amazonas-sede-central--cp-abr-24-2026-gra-c-1--inteligencia-artificial
+entidad_id: gobierno-regional-de-amazonas-sede-central
+nombre: CP-ABR-24-2026-GRA/C-1
+sector: Por clasificar
+nivel_gobierno: nacional
+finalidad: CONTRATACION DE SERVICIO DE INFRAESTRUCTURA, PLATAFORMA, MICROSERVICIOS E INTELIGENCIA ARTIFICIAL EN NUBE PÚBLICA, BAJO MODELO DE BOLSA DE CRÉDITOS, PARA EL DESPLIEGUE, OPERACIÓN Y ESCALAMIENTO DE LOS SISTEMAS DEL GOBIERNO REGIONAL AMAZONAS
+tipo_decision: ''
+supervision_humana_declarada: no_declarado
+proveedor: ''
+vinculo_contractual: ''
+presupuesto: '214000.0'
+estado: indeterminado
+tecnologias: ''
+clasificacion_riesgo_propia: pendiente_de_clasificar
+mapeo_eu_ai_act: ''
+mapeo_nist_ai_rmf: ''
+nivel_confianza: inferido_contratacion
+evidencia:
+- url: https://contratacionesabiertas.oece.gob.pe/api/v1/release/ocds-dgv273-seacev3-1252184-2026-11-07T10:22:55.549095-05:00
+  fecha_captura: '2026-12-04'
+  descripcion: 'Candidato detectado por el término "inteligencia artificial" en contrataciones OECE 2026 (ocid: ocds-dgv273-seacev3-1252184).'
+fecha_alta_registro: '2026-12-04'
+notas: Candidato generado automáticamente por extractores/oece_contrataciones.py. Pendiente de revisión y confirmación.

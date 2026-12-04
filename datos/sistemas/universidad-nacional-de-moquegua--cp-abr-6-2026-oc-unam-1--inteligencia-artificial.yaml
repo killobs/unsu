@@ -1,0 +1,23 @@
+id: universidad-nacional-de-moquegua--cp-abr-6-2026-oc-unam-1--inteligencia-artificial
+entidad_id: universidad-nacional-de-moquegua
+nombre: CP-ABR-6-2026-OC/UNAM-1
+sector: Por clasificar
+nivel_gobierno: nacional
+finalidad: SERVICIO DE SUSCRIPCIÓN ANUAL PARA PLATAFORMA DE HERRAMIENTAS EN INTELIGENCIA ARTIFICIAL, PARA LA EJECUCIÓN DEL ¿PLAN DE TRABAJO PARA LA MEJORA DE LAS CONDICIONES BÁSICAS DE CALIDAD PARA LA UNAM 2026¿
+tipo_decision: ''
+supervision_humana_declarada: no_declarado
+proveedor: ''
+vinculo_contractual: ''
+presupuesto: '0.0'
+estado: indeterminado
+tecnologias: ''
+clasificacion_riesgo_propia: pendiente_de_clasificar
+mapeo_eu_ai_act: ''
+mapeo_nist_ai_rmf: ''
+nivel_confianza: inferido_contratacion
+evidencia:
+- url: https://contratacionesabiertas.oece.gob.pe/api/v1/release/ocds-dgv273-seacev3-1266717-2026-11-24T10:12:47.350969-05:00
+  fecha_captura: '2026-12-04'
+  descripcion: 'Candidato detectado por el término "inteligencia artificial" en contrataciones OECE 2026 (ocid: ocds-dgv273-seacev3-1266717).'
+fecha_alta_registro: '2026-12-04'
+notas: Candidato generado automáticamente por extractores/oece_contrataciones.py. Pendiente de revisión y confirmación.
